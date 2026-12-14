@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Strictly block manuscripts, notes, and unpublished raw datasets
+*.docx
+*.doc
+*.pdf
+*.tex
+*.bib
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.sav
+data/raw/
+manuscript/
